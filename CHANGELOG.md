@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-30)
+## Unreleased (2026-11-08)
 
 <section class="features">
 
 ### Features
 
+-   [`dcf6e6a`](https://github.com/stdlib-js/stdlib/commit/dcf6e6adf19e93db2d6e8931f9b511442f90286b) - add C implementation for stats/base/dists/kumaraswamy/pdf
 -   [`f24ac29`](https://github.com/stdlib-js/stdlib/commit/f24ac296bb5455bb6d4df9428cc6d513c60be940) - add C implementation for `stats/base/dists/t/cdf` [(#14693)](https://github.com/stdlib-js/stdlib/pull/14693)
 -   [`16cbdd1`](https://github.com/stdlib-js/stdlib/commit/16cbdd1b583a02b71073d54b0be447865ab3d92e) - add C implementation for `stats/base/dists/f/cdf` [(#14692)](https://github.com/stdlib-js/stdlib/pull/14692)
 -   [`c36cc64`](https://github.com/stdlib-js/stdlib/commit/c36cc641cd521406e2ad821691962693267a2d78) - add C implementation for `stats/base/dists/betaprime/logcdf` [(#14676)](https://github.com/stdlib-js/stdlib/pull/14676)
@@ -129,9 +130,9 @@
 
 ### Closed Issues
 
-A total of 38 issues were closed in this release:
+A total of 39 issues were closed in this release:
 
-[#209](https://github.com/stdlib-js/stdlib/issues/209), [#3386](https://github.com/stdlib-js/stdlib/issues/3386), [#3426](https://github.com/stdlib-js/stdlib/issues/3426), [#3437](https://github.com/stdlib-js/stdlib/issues/3437), [#3439](https://github.com/stdlib-js/stdlib/issues/3439), [#3465](https://github.com/stdlib-js/stdlib/issues/3465), [#3468](https://github.com/stdlib-js/stdlib/issues/3468), [#3474](https://github.com/stdlib-js/stdlib/issues/3474), [#3503](https://github.com/stdlib-js/stdlib/issues/3503), [#3568](https://github.com/stdlib-js/stdlib/issues/3568), [#3571](https://github.com/stdlib-js/stdlib/issues/3571), [#3575](https://github.com/stdlib-js/stdlib/issues/3575), [#3594](https://github.com/stdlib-js/stdlib/issues/3594), [#3612](https://github.com/stdlib-js/stdlib/issues/3612), [#3659](https://github.com/stdlib-js/stdlib/issues/3659), [#3660](https://github.com/stdlib-js/stdlib/issues/3660), [#3665](https://github.com/stdlib-js/stdlib/issues/3665), [#3677](https://github.com/stdlib-js/stdlib/issues/3677), [#3747](https://github.com/stdlib-js/stdlib/issues/3747), [#3756](https://github.com/stdlib-js/stdlib/issues/3756), [#3760](https://github.com/stdlib-js/stdlib/issues/3760), [#3766](https://github.com/stdlib-js/stdlib/issues/3766), [#3767](https://github.com/stdlib-js/stdlib/issues/3767), [#3786](https://github.com/stdlib-js/stdlib/issues/3786), [#3793](https://github.com/stdlib-js/stdlib/issues/3793), [#3794](https://github.com/stdlib-js/stdlib/issues/3794), [#3861](https://github.com/stdlib-js/stdlib/issues/3861), [#3869](https://github.com/stdlib-js/stdlib/issues/3869), [#3872](https://github.com/stdlib-js/stdlib/issues/3872), [#3882](https://github.com/stdlib-js/stdlib/issues/3882), [#3883](https://github.com/stdlib-js/stdlib/issues/3883), [#3887](https://github.com/stdlib-js/stdlib/issues/3887), [#10662](https://github.com/stdlib-js/stdlib/issues/10662), [#10851](https://github.com/stdlib-js/stdlib/issues/10851), [#10978](https://github.com/stdlib-js/stdlib/issues/10978), [#10979](https://github.com/stdlib-js/stdlib/issues/10979), [#11289](https://github.com/stdlib-js/stdlib/issues/11289), [#14863](https://github.com/stdlib-js/stdlib/issues/14863)
+[#209](https://github.com/stdlib-js/stdlib/issues/209), [#3386](https://github.com/stdlib-js/stdlib/issues/3386), [#3426](https://github.com/stdlib-js/stdlib/issues/3426), [#3437](https://github.com/stdlib-js/stdlib/issues/3437), [#3439](https://github.com/stdlib-js/stdlib/issues/3439), [#3465](https://github.com/stdlib-js/stdlib/issues/3465), [#3468](https://github.com/stdlib-js/stdlib/issues/3468), [#3474](https://github.com/stdlib-js/stdlib/issues/3474), [#3503](https://github.com/stdlib-js/stdlib/issues/3503), [#3568](https://github.com/stdlib-js/stdlib/issues/3568), [#3571](https://github.com/stdlib-js/stdlib/issues/3571), [#3575](https://github.com/stdlib-js/stdlib/issues/3575), [#3594](https://github.com/stdlib-js/stdlib/issues/3594), [#3612](https://github.com/stdlib-js/stdlib/issues/3612), [#3659](https://github.com/stdlib-js/stdlib/issues/3659), [#3660](https://github.com/stdlib-js/stdlib/issues/3660), [#3665](https://github.com/stdlib-js/stdlib/issues/3665), [#3677](https://github.com/stdlib-js/stdlib/issues/3677), [#3747](https://github.com/stdlib-js/stdlib/issues/3747), [#3756](https://github.com/stdlib-js/stdlib/issues/3756), [#3760](https://github.com/stdlib-js/stdlib/issues/3760), [#3766](https://github.com/stdlib-js/stdlib/issues/3766), [#3767](https://github.com/stdlib-js/stdlib/issues/3767), [#3786](https://github.com/stdlib-js/stdlib/issues/3786), [#3793](https://github.com/stdlib-js/stdlib/issues/3793), [#3794](https://github.com/stdlib-js/stdlib/issues/3794), [#3861](https://github.com/stdlib-js/stdlib/issues/3861), [#3869](https://github.com/stdlib-js/stdlib/issues/3869), [#3872](https://github.com/stdlib-js/stdlib/issues/3872), [#3882](https://github.com/stdlib-js/stdlib/issues/3882), [#3883](https://github.com/stdlib-js/stdlib/issues/3883), [#3887](https://github.com/stdlib-js/stdlib/issues/3887), [#5230](https://github.com/stdlib-js/stdlib/issues/5230), [#10662](https://github.com/stdlib-js/stdlib/issues/10662), [#10851](https://github.com/stdlib-js/stdlib/issues/10851), [#10978](https://github.com/stdlib-js/stdlib/issues/10978), [#10979](https://github.com/stdlib-js/stdlib/issues/10979), [#11289](https://github.com/stdlib-js/stdlib/issues/11289), [#14863](https://github.com/stdlib-js/stdlib/issues/14863)
 
 </section>
 
@@ -143,6 +144,16 @@ A total of 38 issues were closed in this release:
 
 <details>
 
+-   [`09f03dd`](https://github.com/stdlib-js/stdlib/commit/09f03dd17ff939ee738b0cf1f08bdd7b07a3ea0b) - **docs:** fix typo [(#16524)](https://github.com/stdlib-js/stdlib/pull/16524) _(by ItsAbir005)_
+-   [`8f624de`](https://github.com/stdlib-js/stdlib/commit/8f624de7eaf721da6bdb42adc299c4876a856c0f) - **style:** add missing whitespace [(#16522)](https://github.com/stdlib-js/stdlib/pull/16522) _(by Philipp Burckhardt)_
+-   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
+-   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
+-   [`b7ad899`](https://github.com/stdlib-js/stdlib/commit/b7ad8998c9f914b92976cf5c4cdc860572bd87dd) - **chore:** clean-up [(#16437)](https://github.com/stdlib-js/stdlib/pull/16437) _(by Philipp Burckhardt)_
+-   [`dcf6e6a`](https://github.com/stdlib-js/stdlib/commit/dcf6e6adf19e93db2d6e8931f9b511442f90286b) - **feat:** add C implementation for stats/base/dists/kumaraswamy/pdf _(by Philipp Burckhardt)_
+-   [`d213b8d`](https://github.com/stdlib-js/stdlib/commit/d213b8d5ab11a1294b622cae091b90278feb1c87) - **docs:** add missing blank line [(#16399)](https://github.com/stdlib-js/stdlib/pull/16399) _(by harsh-thakkar7)_
+-   [`3d0f691`](https://github.com/stdlib-js/stdlib/commit/3d0f691c9cf07ed7bffa4f8c6ba663f55908d2ae) - **refactor:** use `constants/float64/nan` in `stats/base/dists/levy/stdev` [(#16383)](https://github.com/stdlib-js/stdlib/pull/16383) _(by Hardik Gupta)_
+-   [`729ec95`](https://github.com/stdlib-js/stdlib/commit/729ec95c344790e6282a38b84ae6c7cb846dde9d) - **refactor:** use `constants/float64/nan` in `stats/base/dists/levy/mode` [(#16381)](https://github.com/stdlib-js/stdlib/pull/16381) _(by Hardik Gupta)_
+-   [`eb0d4e0`](https://github.com/stdlib-js/stdlib/commit/eb0d4e00e50bd26c88ff3562ff90438ceba5112f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/levy/median` [(#16372)](https://github.com/stdlib-js/stdlib/pull/16372) _(by Hardik Gupta)_
 -   [`922ca1e`](https://github.com/stdlib-js/stdlib/commit/922ca1e560c9b3eee5e25fc80e24ea275ee51da6) - **docs:** update descriptions [(#16376)](https://github.com/stdlib-js/stdlib/pull/16376) _(by stdlib-bot)_
 -   [`50e0691`](https://github.com/stdlib-js/stdlib/commit/50e0691613d8a044b075b89bf6f1a0e6ac2e2851) - **refactor:** use `constants/float64/nan` in `stats/base/dists/levy/mean` [(#16367)](https://github.com/stdlib-js/stdlib/pull/16367) _(by Hardik Gupta)_
 -   [`a2e9b09`](https://github.com/stdlib-js/stdlib/commit/a2e9b09238a649840b82ee49b4503567a4303ceb) - **refactor:** use `constants/float64/nan` in `stats/base/dists/beta/mean` [(#16357)](https://github.com/stdlib-js/stdlib/pull/16357) _(by RONAK CHAKRAWATI)_
@@ -922,7 +933,7 @@ A total of 38 issues were closed in this release:
 
 ### Contributors
 
-A total of 37 people contributed to this release. Thank you to the following contributors:
+A total of 39 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan Sharma
 -   Aryan kumar
@@ -934,6 +945,7 @@ A total of 37 people contributed to this release. Thank you to the following con
 -   Divyanshu
 -   Guneet Gill
 -   Hardik Gupta
+-   ItsAbir005
 -   Jannatul Mawa
 -   Kamal Singh Rautela
 -   Karan Anand
@@ -961,6 +973,7 @@ A total of 37 people contributed to this release. Thank you to the following con
 -   Yug Bhatia
 -   Yuvi Mittal
 -   anee3
+-   harsh-thakkar7
 
 </section>
 
