@@ -4,12 +4,14 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-08)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
 ### Features
 
+-   [`4f70a0f`](https://github.com/stdlib-js/stdlib/commit/4f70a0ff835321a572b652c3d4633cb8944e7fd7) - add `stats/base/dists/wald` namespace [(#15861)](https://github.com/stdlib-js/stdlib/pull/15861)
+-   [`8fb16e7`](https://github.com/stdlib-js/stdlib/commit/8fb16e7267f1b81c98367d08c83c613bf85e7a8f) - add `stats/base/dists/wald/ctor` [(#15859)](https://github.com/stdlib-js/stdlib/pull/15859)
 -   [`dcf6e6a`](https://github.com/stdlib-js/stdlib/commit/dcf6e6adf19e93db2d6e8931f9b511442f90286b) - add C implementation for stats/base/dists/kumaraswamy/pdf
 -   [`f24ac29`](https://github.com/stdlib-js/stdlib/commit/f24ac296bb5455bb6d4df9428cc6d513c60be940) - add C implementation for `stats/base/dists/t/cdf` [(#14693)](https://github.com/stdlib-js/stdlib/pull/14693)
 -   [`16cbdd1`](https://github.com/stdlib-js/stdlib/commit/16cbdd1b583a02b71073d54b0be447865ab3d92e) - add C implementation for `stats/base/dists/f/cdf` [(#14692)](https://github.com/stdlib-js/stdlib/pull/14692)
@@ -96,6 +98,7 @@
 
 ### Bug Fixes
 
+-   [`28266dd`](https://github.com/stdlib-js/stdlib/commit/28266dd385dd67876970c97b282ab2810f87e89b) - return `NaN` for invalid `k` in `stats/base/dists/chi/cdf` factory [(#16894)](https://github.com/stdlib-js/stdlib/pull/16894)
 -   [`ebec084`](https://github.com/stdlib-js/stdlib/commit/ebec0844648d51499375251f2da71a7016528245) - clamp only the upper bound and clean-up [(#16108)](https://github.com/stdlib-js/stdlib/pull/16108)
 -   [`748a9c8`](https://github.com/stdlib-js/stdlib/commit/748a9c8ba229d8396a549febba5919fb2c920e34) - avoid overflow/underflow in C implementation of `truncated-normal/pdf` [(#15576)](https://github.com/stdlib-js/stdlib/pull/15576)
 -   [`810e5f5`](https://github.com/stdlib-js/stdlib/commit/810e5f59051741b68f46e640f7db56103283f067) - avoid integer overflow [(#14972)](https://github.com/stdlib-js/stdlib/pull/14972)
@@ -130,9 +133,9 @@
 
 ### Closed Issues
 
-A total of 39 issues were closed in this release:
+A total of 43 issues were closed in this release:
 
-[#209](https://github.com/stdlib-js/stdlib/issues/209), [#3386](https://github.com/stdlib-js/stdlib/issues/3386), [#3426](https://github.com/stdlib-js/stdlib/issues/3426), [#3437](https://github.com/stdlib-js/stdlib/issues/3437), [#3439](https://github.com/stdlib-js/stdlib/issues/3439), [#3465](https://github.com/stdlib-js/stdlib/issues/3465), [#3468](https://github.com/stdlib-js/stdlib/issues/3468), [#3474](https://github.com/stdlib-js/stdlib/issues/3474), [#3503](https://github.com/stdlib-js/stdlib/issues/3503), [#3568](https://github.com/stdlib-js/stdlib/issues/3568), [#3571](https://github.com/stdlib-js/stdlib/issues/3571), [#3575](https://github.com/stdlib-js/stdlib/issues/3575), [#3594](https://github.com/stdlib-js/stdlib/issues/3594), [#3612](https://github.com/stdlib-js/stdlib/issues/3612), [#3659](https://github.com/stdlib-js/stdlib/issues/3659), [#3660](https://github.com/stdlib-js/stdlib/issues/3660), [#3665](https://github.com/stdlib-js/stdlib/issues/3665), [#3677](https://github.com/stdlib-js/stdlib/issues/3677), [#3747](https://github.com/stdlib-js/stdlib/issues/3747), [#3756](https://github.com/stdlib-js/stdlib/issues/3756), [#3760](https://github.com/stdlib-js/stdlib/issues/3760), [#3766](https://github.com/stdlib-js/stdlib/issues/3766), [#3767](https://github.com/stdlib-js/stdlib/issues/3767), [#3786](https://github.com/stdlib-js/stdlib/issues/3786), [#3793](https://github.com/stdlib-js/stdlib/issues/3793), [#3794](https://github.com/stdlib-js/stdlib/issues/3794), [#3861](https://github.com/stdlib-js/stdlib/issues/3861), [#3869](https://github.com/stdlib-js/stdlib/issues/3869), [#3872](https://github.com/stdlib-js/stdlib/issues/3872), [#3882](https://github.com/stdlib-js/stdlib/issues/3882), [#3883](https://github.com/stdlib-js/stdlib/issues/3883), [#3887](https://github.com/stdlib-js/stdlib/issues/3887), [#5230](https://github.com/stdlib-js/stdlib/issues/5230), [#10662](https://github.com/stdlib-js/stdlib/issues/10662), [#10851](https://github.com/stdlib-js/stdlib/issues/10851), [#10978](https://github.com/stdlib-js/stdlib/issues/10978), [#10979](https://github.com/stdlib-js/stdlib/issues/10979), [#11289](https://github.com/stdlib-js/stdlib/issues/11289), [#14863](https://github.com/stdlib-js/stdlib/issues/14863)
+[#209](https://github.com/stdlib-js/stdlib/issues/209), [#3386](https://github.com/stdlib-js/stdlib/issues/3386), [#3426](https://github.com/stdlib-js/stdlib/issues/3426), [#3437](https://github.com/stdlib-js/stdlib/issues/3437), [#3439](https://github.com/stdlib-js/stdlib/issues/3439), [#3465](https://github.com/stdlib-js/stdlib/issues/3465), [#3468](https://github.com/stdlib-js/stdlib/issues/3468), [#3474](https://github.com/stdlib-js/stdlib/issues/3474), [#3503](https://github.com/stdlib-js/stdlib/issues/3503), [#3568](https://github.com/stdlib-js/stdlib/issues/3568), [#3571](https://github.com/stdlib-js/stdlib/issues/3571), [#3575](https://github.com/stdlib-js/stdlib/issues/3575), [#3594](https://github.com/stdlib-js/stdlib/issues/3594), [#3612](https://github.com/stdlib-js/stdlib/issues/3612), [#3659](https://github.com/stdlib-js/stdlib/issues/3659), [#3660](https://github.com/stdlib-js/stdlib/issues/3660), [#3665](https://github.com/stdlib-js/stdlib/issues/3665), [#3677](https://github.com/stdlib-js/stdlib/issues/3677), [#3747](https://github.com/stdlib-js/stdlib/issues/3747), [#3756](https://github.com/stdlib-js/stdlib/issues/3756), [#3760](https://github.com/stdlib-js/stdlib/issues/3760), [#3766](https://github.com/stdlib-js/stdlib/issues/3766), [#3767](https://github.com/stdlib-js/stdlib/issues/3767), [#3786](https://github.com/stdlib-js/stdlib/issues/3786), [#3793](https://github.com/stdlib-js/stdlib/issues/3793), [#3794](https://github.com/stdlib-js/stdlib/issues/3794), [#3861](https://github.com/stdlib-js/stdlib/issues/3861), [#3869](https://github.com/stdlib-js/stdlib/issues/3869), [#3872](https://github.com/stdlib-js/stdlib/issues/3872), [#3882](https://github.com/stdlib-js/stdlib/issues/3882), [#3883](https://github.com/stdlib-js/stdlib/issues/3883), [#3887](https://github.com/stdlib-js/stdlib/issues/3887), [#4989](https://github.com/stdlib-js/stdlib/issues/4989), [#5230](https://github.com/stdlib-js/stdlib/issues/5230), [#10662](https://github.com/stdlib-js/stdlib/issues/10662), [#10851](https://github.com/stdlib-js/stdlib/issues/10851), [#10978](https://github.com/stdlib-js/stdlib/issues/10978), [#10979](https://github.com/stdlib-js/stdlib/issues/10979), [#11289](https://github.com/stdlib-js/stdlib/issues/11289), [#14863](https://github.com/stdlib-js/stdlib/issues/14863), [#16585](https://github.com/stdlib-js/stdlib/issues/16585), [#16662](https://github.com/stdlib-js/stdlib/issues/16662), [#17210](https://github.com/stdlib-js/stdlib/issues/17210)
 
 </section>
 
@@ -144,6 +147,225 @@ A total of 39 issues were closed in this release:
 
 <details>
 
+-   [`a1eca36`](https://github.com/stdlib-js/stdlib/commit/a1eca36eb3093945fa9effd483177707a7cdbece) - **chore:** clean-up [(#17439)](https://github.com/stdlib-js/stdlib/pull/17439) _(by Philipp Burckhardt)_
+-   [`6d9bf4d`](https://github.com/stdlib-js/stdlib/commit/6d9bf4dea6c869d08b7631a2980bb56ac4c4d0ce) - **refactor:** use `constants/float64/nan` in `stats/base/dists/chi/mean` [(#17541)](https://github.com/stdlib-js/stdlib/pull/17541) _(by Ippili Chinmayi)_
+-   [`f502f0c`](https://github.com/stdlib-js/stdlib/commit/f502f0cc5335a480bc903cf68431c6f0d5fd6629) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/logcdf` [(#17525)](https://github.com/stdlib-js/stdlib/pull/17525) _(by Razeen Shaheed)_
+-   [`0270839`](https://github.com/stdlib-js/stdlib/commit/02708398c93edcf62112074b9074907e221e91e1) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/logpdf` [(#17526)](https://github.com/stdlib-js/stdlib/pull/17526) _(by Razeen Shaheed)_
+-   [`22e4037`](https://github.com/stdlib-js/stdlib/commit/22e4037ce859d4e8f9e8cbc3e86eb7e10ece524e) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/mgf` [(#17527)](https://github.com/stdlib-js/stdlib/pull/17527) _(by Razeen Shaheed)_
+-   [`79a5610`](https://github.com/stdlib-js/stdlib/commit/79a561063fbb8bd7975820a9dcdd6c89d3dd51a8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/pdf` [(#17528)](https://github.com/stdlib-js/stdlib/pull/17528) _(by Razeen Shaheed)_
+-   [`9eff899`](https://github.com/stdlib-js/stdlib/commit/9eff899d2fa9fa6131521bec3eede0ef9ed0ea8b) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/skewness` [(#17530)](https://github.com/stdlib-js/stdlib/pull/17530) _(by Razeen Shaheed)_
+-   [`f4812ee`](https://github.com/stdlib-js/stdlib/commit/f4812eeb0d0c2210efd153c540675a48d1831c8c) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/quantile` [(#17529)](https://github.com/stdlib-js/stdlib/pull/17529) _(by Razeen Shaheed)_
+-   [`1f9c0a3`](https://github.com/stdlib-js/stdlib/commit/1f9c0a33d75efb7c6e6f0ecd5af18bc41a62c660) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/stdev` [(#17531)](https://github.com/stdlib-js/stdlib/pull/17531) _(by Razeen Shaheed)_
+-   [`ec4b8a7`](https://github.com/stdlib-js/stdlib/commit/ec4b8a7c9962ee733c6405e6740517d2d872ed41) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/variance` [(#17532)](https://github.com/stdlib-js/stdlib/pull/17532) _(by Razeen Shaheed)_
+-   [`d2596cc`](https://github.com/stdlib-js/stdlib/commit/d2596cc62a31d1b6ba4a84d9bda89d417c9197dd) - **bench:** refactor random number generation in `stats/base/dists/gumbel/logpdf` [(#17484)](https://github.com/stdlib-js/stdlib/pull/17484) _(by naman goyal)_
+-   [`e5b9779`](https://github.com/stdlib-js/stdlib/commit/e5b9779f8b8d57170619d3f53848082991f75137) - **refactor:** use `constants/float64/nan` in `stats/base/dists/logistic/mode` [(#17485)](https://github.com/stdlib-js/stdlib/pull/17485) _(by naman goyal)_
+-   [`f42e43c`](https://github.com/stdlib-js/stdlib/commit/f42e43c8f8570f112da0365d9c68c31555a0cce8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/logistic/variance` [(#17400)](https://github.com/stdlib-js/stdlib/pull/17400) _(by Debojit Dey)_
+-   [`1eea307`](https://github.com/stdlib-js/stdlib/commit/1eea30733fdc99c0b0ebbf8d6e908a18084657b6) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/median` [(#17378)](https://github.com/stdlib-js/stdlib/pull/17378) _(by Ippili Chinmayi)_
+-   [`225e0ad`](https://github.com/stdlib-js/stdlib/commit/225e0ad637db61113f0a4c377b10f1d6fed5bc73) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/mode` [(#17366)](https://github.com/stdlib-js/stdlib/pull/17366) _(by Razeen Shaheed)_
+-   [`4acf085`](https://github.com/stdlib-js/stdlib/commit/4acf085967e6496473f2d99eb5843550a98a457d) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/pmf` [(#17367)](https://github.com/stdlib-js/stdlib/pull/17367) _(by Razeen Shaheed)_
+-   [`57b57cb`](https://github.com/stdlib-js/stdlib/commit/57b57cbab3fdbb6e335e1aea8c10724f037a1a52) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/skewness` [(#17368)](https://github.com/stdlib-js/stdlib/pull/17368) _(by Razeen Shaheed)_
+-   [`c69f53f`](https://github.com/stdlib-js/stdlib/commit/c69f53fa564fed921ec7e19328e8396cb7ce7214) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/stdev` [(#17369)](https://github.com/stdlib-js/stdlib/pull/17369) _(by Razeen Shaheed)_
+-   [`6a06371`](https://github.com/stdlib-js/stdlib/commit/6a06371575c567ca2b216ad18026a2b4abae6320) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/variance` [(#17370)](https://github.com/stdlib-js/stdlib/pull/17370) _(by Razeen Shaheed)_
+-   [`00c96bd`](https://github.com/stdlib-js/stdlib/commit/00c96bdcc0f727de1382caaa344ddae133cce5db) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/cdf` [(#17371)](https://github.com/stdlib-js/stdlib/pull/17371) _(by Razeen Shaheed)_
+-   [`8cb8826`](https://github.com/stdlib-js/stdlib/commit/8cb8826511c8816a82e3778db60ca5532d0748b0) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/entropy` [(#17372)](https://github.com/stdlib-js/stdlib/pull/17372) _(by Razeen Shaheed)_
+-   [`b7fb221`](https://github.com/stdlib-js/stdlib/commit/b7fb221006e1bbc864b1598735d9dad4fa0267f5) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/kurtosis` [(#17373)](https://github.com/stdlib-js/stdlib/pull/17373) _(by Razeen Shaheed)_
+-   [`7556f7d`](https://github.com/stdlib-js/stdlib/commit/7556f7d2d385e5b5de5050af31b818236bd545c8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/entropy` [(#17357)](https://github.com/stdlib-js/stdlib/pull/17357) _(by Razeen Shaheed)_
+-   [`9d371df`](https://github.com/stdlib-js/stdlib/commit/9d371dfdf51ea057b24676a8966b3df7403cf965) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/kurtosis` [(#17358)](https://github.com/stdlib-js/stdlib/pull/17358) _(by Razeen Shaheed)_
+-   [`a8c5ece`](https://github.com/stdlib-js/stdlib/commit/a8c5ece3013cc1c52570ae4be6f139b87c9e4bfc) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/cdf` [(#17356)](https://github.com/stdlib-js/stdlib/pull/17356) _(by Razeen Shaheed)_
+-   [`98374a2`](https://github.com/stdlib-js/stdlib/commit/98374a268d2bb5aeceafc2929642b0f8927c2205) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/logcdf` [(#17359)](https://github.com/stdlib-js/stdlib/pull/17359) _(by Razeen Shaheed)_
+-   [`4bc8914`](https://github.com/stdlib-js/stdlib/commit/4bc891409e73ba997afb0929b2b9c8316196f4a5) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/logpmf` [(#17360)](https://github.com/stdlib-js/stdlib/pull/17360) _(by Razeen Shaheed)_
+-   [`9007015`](https://github.com/stdlib-js/stdlib/commit/90070158dcbb4ab5b35296a3702c2bc5b62e3971) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/median` [(#17362)](https://github.com/stdlib-js/stdlib/pull/17362) _(by Razeen Shaheed)_
+-   [`2e4f775`](https://github.com/stdlib-js/stdlib/commit/2e4f77545e7009e8ed6e0e833acb5cc413328be8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/mean` [(#17361)](https://github.com/stdlib-js/stdlib/pull/17361) _(by Razeen Shaheed)_
+-   [`a73fb76`](https://github.com/stdlib-js/stdlib/commit/a73fb7698126c7437ae9a27d944d857254cdc188) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/mgf` [(#17363)](https://github.com/stdlib-js/stdlib/pull/17363) _(by Razeen Shaheed)_
+-   [`d51cce6`](https://github.com/stdlib-js/stdlib/commit/d51cce6f0ee73fe7004f682b3157da502fb43d52) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/variance` [(#17354)](https://github.com/stdlib-js/stdlib/pull/17354) _(by Razeen Shaheed)_
+-   [`6c6d786`](https://github.com/stdlib-js/stdlib/commit/6c6d7869a383518533e867ab5dd20f984ce04439) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/stdev` [(#17353)](https://github.com/stdlib-js/stdlib/pull/17353) _(by Razeen Shaheed)_
+-   [`c193136`](https://github.com/stdlib-js/stdlib/commit/c19313609ac0245139e00480c034b67d3513aab8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/skewness` [(#17352)](https://github.com/stdlib-js/stdlib/pull/17352) _(by Razeen Shaheed)_
+-   [`ed08626`](https://github.com/stdlib-js/stdlib/commit/ed08626567f6b04a693526ac8bfb66d3f442d183) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/quantile` [(#17351)](https://github.com/stdlib-js/stdlib/pull/17351) _(by Razeen Shaheed)_
+-   [`17944a6`](https://github.com/stdlib-js/stdlib/commit/17944a67b741c9f0eb1b0c9870a9ea840cb2d312) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/mode` [(#17350)](https://github.com/stdlib-js/stdlib/pull/17350) _(by Razeen Shaheed)_
+-   [`175473e`](https://github.com/stdlib-js/stdlib/commit/175473ec241fa071ac944808ef2bd1e52afe8673) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/logpdf` [(#17349)](https://github.com/stdlib-js/stdlib/pull/17349) _(by Razeen Shaheed)_
+-   [`969ce39`](https://github.com/stdlib-js/stdlib/commit/969ce391bb6491f6ca73f5d82c8479f86c7a96b0) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/logcdf` [(#17348)](https://github.com/stdlib-js/stdlib/pull/17348) _(by Razeen Shaheed)_
+-   [`eb0e0b0`](https://github.com/stdlib-js/stdlib/commit/eb0e0b0e4c71656e481fab5f4745328e19de0c9c) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/kurtosis` [(#17347)](https://github.com/stdlib-js/stdlib/pull/17347) _(by Razeen Shaheed)_
+-   [`107a4fe`](https://github.com/stdlib-js/stdlib/commit/107a4fe5c2e933adc71e1be1a01d7fff05e4f2c7) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/cdf` [(#17346)](https://github.com/stdlib-js/stdlib/pull/17346) _(by Razeen Shaheed)_
+-   [`cd1a241`](https://github.com/stdlib-js/stdlib/commit/cd1a241a0de35341acf5e0af4d35548fea6a58eb) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/kurtosis` [(#17338)](https://github.com/stdlib-js/stdlib/pull/17338) _(by Razeen Shaheed)_
+-   [`81a6f14`](https://github.com/stdlib-js/stdlib/commit/81a6f14a01ae6234c1b08273c6a5864513b7eacb) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/logpdf` [(#17339)](https://github.com/stdlib-js/stdlib/pull/17339) _(by Razeen Shaheed)_
+-   [`216d146`](https://github.com/stdlib-js/stdlib/commit/216d1464dc0c1998a53c88b13b34d6fb77aaab80) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/mean` [(#17340)](https://github.com/stdlib-js/stdlib/pull/17340) _(by Razeen Shaheed)_
+-   [`6658c49`](https://github.com/stdlib-js/stdlib/commit/6658c49f8d767a1f7bb813d299c76c6bf0bc3f03) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/median` [(#17341)](https://github.com/stdlib-js/stdlib/pull/17341) _(by Razeen Shaheed)_
+-   [`385c655`](https://github.com/stdlib-js/stdlib/commit/385c6559f08f33cc7aa46ace13ff2106fa5747f8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/mode` [(#17342)](https://github.com/stdlib-js/stdlib/pull/17342) _(by Razeen Shaheed)_
+-   [`3bf0dce`](https://github.com/stdlib-js/stdlib/commit/3bf0dcebc6586307eddde0dceec1abe6f3d4b728) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/skewness` [(#17343)](https://github.com/stdlib-js/stdlib/pull/17343) _(by Razeen Shaheed)_
+-   [`97937e9`](https://github.com/stdlib-js/stdlib/commit/97937e93e8cf27fc11677e03d316ab9b12978e7b) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/variance` [(#17344)](https://github.com/stdlib-js/stdlib/pull/17344) _(by Razeen Shaheed)_
+-   [`02f427e`](https://github.com/stdlib-js/stdlib/commit/02f427eeb6f6bc086538fd31eb060a7ce35987ce) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/entropy` [(#17337)](https://github.com/stdlib-js/stdlib/pull/17337) _(by Razeen Shaheed)_
+-   [`c0af9af`](https://github.com/stdlib-js/stdlib/commit/c0af9af825489ba9af800ad3ca0f05bb6361a2ef) - **docs:** update examples [(#17334)](https://github.com/stdlib-js/stdlib/pull/17334) _(by stdlib-bot)_
+-   [`62568ba`](https://github.com/stdlib-js/stdlib/commit/62568ba841890e1edd254ed68c87712a30346283) - **docs:** update examples [(#17333)](https://github.com/stdlib-js/stdlib/pull/17333) _(by stdlib-bot)_
+-   [`2433a44`](https://github.com/stdlib-js/stdlib/commit/2433a44e7d8efd2df3d90c094881ca8fe7fd3f3b) - **docs:** update examples [(#17335)](https://github.com/stdlib-js/stdlib/pull/17335) _(by stdlib-bot)_
+-   [`24408d9`](https://github.com/stdlib-js/stdlib/commit/24408d9f7495c72bb5c15c21ba52403d6b8176ce) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/median` [(#17317)](https://github.com/stdlib-js/stdlib/pull/17317) _(by Razeen Shaheed, Athan Reines)_
+-   [`52358e9`](https://github.com/stdlib-js/stdlib/commit/52358e956a3c30ba30cd1507b38d0a7b4b1b6160) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/mode` [(#17318)](https://github.com/stdlib-js/stdlib/pull/17318) _(by Razeen Shaheed, Athan Reines)_
+-   [`bd79680`](https://github.com/stdlib-js/stdlib/commit/bd7968008065d4cd3a4567f38c940593acff7093) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/mean` [(#17316)](https://github.com/stdlib-js/stdlib/pull/17316) _(by Razeen Shaheed)_
+-   [`79ea4da`](https://github.com/stdlib-js/stdlib/commit/79ea4da7f6cddc0a17ef879eda8bc88ffc5ac029) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/kurtosis` [(#17315)](https://github.com/stdlib-js/stdlib/pull/17315) _(by Razeen Shaheed)_
+-   [`4cc9668`](https://github.com/stdlib-js/stdlib/commit/4cc966878ea5e935ea81df442674af9224183075) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/pmf` [(#17319)](https://github.com/stdlib-js/stdlib/pull/17319) _(by Razeen Shaheed)_
+-   [`867b531`](https://github.com/stdlib-js/stdlib/commit/867b531b43758f12be204596f43f241eea771764) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/quantile` [(#17320)](https://github.com/stdlib-js/stdlib/pull/17320) _(by Razeen Shaheed)_
+-   [`ef27bb6`](https://github.com/stdlib-js/stdlib/commit/ef27bb625e67f8faaa9d60a66956ec613b203423) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/skewness` [(#17321)](https://github.com/stdlib-js/stdlib/pull/17321) _(by Razeen Shaheed)_
+-   [`1671644`](https://github.com/stdlib-js/stdlib/commit/1671644aa00da331fff771a6b19909347583a8ee) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/variance` [(#17322)](https://github.com/stdlib-js/stdlib/pull/17322) _(by Razeen Shaheed)_
+-   [`c52617d`](https://github.com/stdlib-js/stdlib/commit/c52617dcef8201e0b42666576f741ec124f840c9) - **bench:** refactor random number generation in `stats/base/dists/hypergeometric/mode` [(#17293)](https://github.com/stdlib-js/stdlib/pull/17293) _(by naman goyal)_
+-   [`c25b5d4`](https://github.com/stdlib-js/stdlib/commit/c25b5d46614f01762ad6253aea885c56bc0c36c9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/triangular/median` [(#17295)](https://github.com/stdlib-js/stdlib/pull/17295) _(by Ippili Chinmayi)_
+-   [`c88f8cc`](https://github.com/stdlib-js/stdlib/commit/c88f8cc1615cb606522a19004cd8246a5a680fdd) - **chore:** clean-up [(#17296)](https://github.com/stdlib-js/stdlib/pull/17296) _(by Philipp Burckhardt)_
+-   [`6061066`](https://github.com/stdlib-js/stdlib/commit/606106681a78b03fcc7ad4a9eeb24c0afec15bb9) - **bench:** add missing `time.h` includes to C benchmarks [(#17299)](https://github.com/stdlib-js/stdlib/pull/17299) _(by Philipp Burckhardt)_
+-   [`97a7ec8`](https://github.com/stdlib-js/stdlib/commit/97a7ec848c8b521de33d053ffb6d6dd0265f5e55) - **refactor:** use `constants/float64/nan` in `stats/base/dists/anglit/cdf` [(#17109)](https://github.com/stdlib-js/stdlib/pull/17109) _(by Utkarsh Patwa)_
+-   [`ca78ace`](https://github.com/stdlib-js/stdlib/commit/ca78ace621040876693ebe2398ada827dd97b750) - **refactor:** use `constants/float64/nan` in `stats/base/dists/anglit/mode` [(#17110)](https://github.com/stdlib-js/stdlib/pull/17110) _(by Utkarsh Patwa)_
+-   [`01da531`](https://github.com/stdlib-js/stdlib/commit/01da531eb079a2961cf84bdc3d3c75acf4474d3c) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/variance` [(#17107)](https://github.com/stdlib-js/stdlib/pull/17107) _(by Kartik)_
+-   [`bd93a3e`](https://github.com/stdlib-js/stdlib/commit/bd93a3e39b02af88a3c8e5f844633294909045ef) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/stdev` [(#17108)](https://github.com/stdlib-js/stdlib/pull/17108) _(by Kartik)_
+-   [`4ed94de`](https://github.com/stdlib-js/stdlib/commit/4ed94de6f1fdc8791b3a08e0719bb42a235db439) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/mgf` [(#17112)](https://github.com/stdlib-js/stdlib/pull/17112) _(by Razeen Shaheed)_
+-   [`ea63a38`](https://github.com/stdlib-js/stdlib/commit/ea63a387afb43c8292023d5c9ba9318e1fbec0f6) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/cdf` [(#17111)](https://github.com/stdlib-js/stdlib/pull/17111) _(by Razeen Shaheed)_
+-   [`fc8e9b9`](https://github.com/stdlib-js/stdlib/commit/fc8e9b9bd9e7afdd3ca2167fd657f2975ed5673b) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/quantile` [(#17113)](https://github.com/stdlib-js/stdlib/pull/17113) _(by Razeen Shaheed)_
+-   [`50095ec`](https://github.com/stdlib-js/stdlib/commit/50095ecb4a22b0dc9bbbb3c1e1ef2a7cc5722b94) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/variance` [(#17116)](https://github.com/stdlib-js/stdlib/pull/17116) _(by Razeen Shaheed)_
+-   [`dc90b73`](https://github.com/stdlib-js/stdlib/commit/dc90b737145b1dbca175b55551b7e8b5f37a1f6e) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/skewness` [(#17114)](https://github.com/stdlib-js/stdlib/pull/17114) _(by Razeen Shaheed)_
+-   [`bd3ae68`](https://github.com/stdlib-js/stdlib/commit/bd3ae68bb37093e5b001053458431c42e5fea000) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/stdev` [(#17115)](https://github.com/stdlib-js/stdlib/pull/17115) _(by Razeen Shaheed)_
+-   [`df59a79`](https://github.com/stdlib-js/stdlib/commit/df59a7906cc56ad1b4377f04b6e8a5a7cbacc707) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gamma/mean` [(#17198)](https://github.com/stdlib-js/stdlib/pull/17198) _(by NginxL, Athan Reines)_
+-   [`b6fc38a`](https://github.com/stdlib-js/stdlib/commit/b6fc38abab66df01c761edf1c8883d081a626d29) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/entropy` [(#17159)](https://github.com/stdlib-js/stdlib/pull/17159) _(by Kartik)_
+-   [`6fb4fe6`](https://github.com/stdlib-js/stdlib/commit/6fb4fe652cf5d028f1743e9f2d521dc4e96cd796) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/kurtosis` [(#17160)](https://github.com/stdlib-js/stdlib/pull/17160) _(by Kartik)_
+-   [`7a4d275`](https://github.com/stdlib-js/stdlib/commit/7a4d275af433df945b70c9eb977faf752af6a2d9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/entropy` [(#17118)](https://github.com/stdlib-js/stdlib/pull/17118) _(by Razeen Shaheed)_
+-   [`2b77c85`](https://github.com/stdlib-js/stdlib/commit/2b77c851e9e9aee69fbe672177261cb51489179f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/cdf` [(#17117)](https://github.com/stdlib-js/stdlib/pull/17117) _(by Razeen Shaheed)_
+-   [`d2b50d9`](https://github.com/stdlib-js/stdlib/commit/d2b50d94c04bbd726429976f721c8acf825859a8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bradford/mean` [(#17146)](https://github.com/stdlib-js/stdlib/pull/17146) _(by Uday Gund)_
+-   [`1164970`](https://github.com/stdlib-js/stdlib/commit/11649700c463eb5ab15375164be70f8ae765fad0) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/cdf` [(#17128)](https://github.com/stdlib-js/stdlib/pull/17128) _(by Kartik)_
+-   [`46e634e`](https://github.com/stdlib-js/stdlib/commit/46e634e67528f6fd97eacf8556e8e933f1ebb692) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/cdf` [(#17119)](https://github.com/stdlib-js/stdlib/pull/17119) _(by Kartik)_
+-   [`5f0ad4d`](https://github.com/stdlib-js/stdlib/commit/5f0ad4d8fbc0339f6b088544b3d987c6ed916359) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/entropy` [(#17120)](https://github.com/stdlib-js/stdlib/pull/17120) _(by Kartik)_
+-   [`a978b10`](https://github.com/stdlib-js/stdlib/commit/a978b105a7965ef7d7c9a6295f396ea1e083e2eb) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/quantile` [(#17122)](https://github.com/stdlib-js/stdlib/pull/17122) _(by Kartik)_
+-   [`efc1f43`](https://github.com/stdlib-js/stdlib/commit/efc1f435864860994db5293d54d2c5b6762c6879) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/mgf` [(#17121)](https://github.com/stdlib-js/stdlib/pull/17121) _(by Kartik)_
+-   [`85f7877`](https://github.com/stdlib-js/stdlib/commit/85f7877ed99bc8079370f9c172c7d180438304c5) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/mode` [(#17187)](https://github.com/stdlib-js/stdlib/pull/17187) _(by Kartik)_
+-   [`fde5e54`](https://github.com/stdlib-js/stdlib/commit/fde5e54960d2f099cd1a456a15dc807a1f7cc90a) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/quantile` [(#17188)](https://github.com/stdlib-js/stdlib/pull/17188) _(by Kartik)_
+-   [`abf71a4`](https://github.com/stdlib-js/stdlib/commit/abf71a414cc22560aa952aef85b9bd291a7e874f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/skewness` [(#17189)](https://github.com/stdlib-js/stdlib/pull/17189) _(by Kartik)_
+-   [`218a084`](https://github.com/stdlib-js/stdlib/commit/218a08402887537bac9fa9b0fd472702c35116d5) - **docs:** align return annotation [(#17211)](https://github.com/stdlib-js/stdlib/pull/17211) _(by Aditya Pandey)_
+-   [`1c689f5`](https://github.com/stdlib-js/stdlib/commit/1c689f54a7f5b3f7194c0dc498c661ef8beac7a4) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bradford/variance` [(#17240)](https://github.com/stdlib-js/stdlib/pull/17240) _(by naman goyal)_
+-   [`1ef3972`](https://github.com/stdlib-js/stdlib/commit/1ef39729f9eeca955397a0d19ca273e227f62c05) - **refactor:** use `constants/float64/nan` in `stats/base/dists/weibull/mean` [(#17288)](https://github.com/stdlib-js/stdlib/pull/17288) _(by Ippili Chinmayi)_
+-   [`a27a6f8`](https://github.com/stdlib-js/stdlib/commit/a27a6f8cdc8bc1b6cc981d3177f43de2b5eee68e) - **chore:** add keyword [(#12942)](https://github.com/stdlib-js/stdlib/pull/12942) _(by Philipp Burckhardt, Athan Reines)_
+-   [`5912df8`](https://github.com/stdlib-js/stdlib/commit/5912df8bf62b09496e379dfb505ad3c1ad48fb0c) - **docs:** fix negative zero return annotations in `stats/base/dists/*` [(#17007)](https://github.com/stdlib-js/stdlib/pull/17007) _(by Philipp Burckhardt)_
+-   [`8d9dd01`](https://github.com/stdlib-js/stdlib/commit/8d9dd0120158fa0b779cd117c9c8db7e4f865fc4) - **docs:** add missing intro section comment [(#17050)](https://github.com/stdlib-js/stdlib/pull/17050) _(by Philipp Burckhardt)_
+-   [`619e10f`](https://github.com/stdlib-js/stdlib/commit/619e10f86813acacefc5467d10e3c6be2bb8d521) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`e398989`](https://github.com/stdlib-js/stdlib/commit/e3989894e8dbdcd7eb6fd513c277039b6854752c) - **docs:** update namespace table of contents [(#17266)](https://github.com/stdlib-js/stdlib/pull/17266) _(by stdlib-bot)_
+-   [`75382b3`](https://github.com/stdlib-js/stdlib/commit/75382b370f012e8d083292e07a4942eb865f6c0d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`9c3df39`](https://github.com/stdlib-js/stdlib/commit/9c3df39b538b735a156713bf842b66e30c9fc353) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`a681c05`](https://github.com/stdlib-js/stdlib/commit/a681c05d03576f51d9783d5b8e35265b1709fb29) - **docs:** fix examples and descriptions [(#17141)](https://github.com/stdlib-js/stdlib/pull/17141) _(by stdlib-bot)_
+-   [`44d1154`](https://github.com/stdlib-js/stdlib/commit/44d11547ce7b1ee15930ab469e508fb2b7f32c51) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/kurtosis` [(#17090)](https://github.com/stdlib-js/stdlib/pull/17090) _(by Kartik)_
+-   [`343d077`](https://github.com/stdlib-js/stdlib/commit/343d07745df9fd08b45af2e5328cee1ec0e860b9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/skewness` [(#17089)](https://github.com/stdlib-js/stdlib/pull/17089) _(by Kartik)_
+-   [`93f2fc0`](https://github.com/stdlib-js/stdlib/commit/93f2fc011b480367057524776d37cacc3548af2f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/variance` [(#17088)](https://github.com/stdlib-js/stdlib/pull/17088) _(by Kartik)_
+-   [`6ec94fe`](https://github.com/stdlib-js/stdlib/commit/6ec94feb26caf9c775c4e37f730faf628b5197b5) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/median` [(#17087)](https://github.com/stdlib-js/stdlib/pull/17087) _(by Kartik)_
+-   [`0ebc1f0`](https://github.com/stdlib-js/stdlib/commit/0ebc1f05ac20f2fa6cb7e0d3dcaf41d06cc3c6e2) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/mean` [(#17086)](https://github.com/stdlib-js/stdlib/pull/17086) _(by Kartik)_
+-   [`a48b605`](https://github.com/stdlib-js/stdlib/commit/a48b6052e05d74129d5cab7ca179310b0f49ad9e) - **refactor:** use `constants/float64/nan` in `stats/base/dists/tukey-lambda/mode` [(#17085)](https://github.com/stdlib-js/stdlib/pull/17085) _(by Kartik)_
+-   [`967dfa3`](https://github.com/stdlib-js/stdlib/commit/967dfa38b828c1db71e566ac5266ba177911d303) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/mode` [(#17073)](https://github.com/stdlib-js/stdlib/pull/17073) _(by Razeen Shaheed)_
+-   [`0fb0fe9`](https://github.com/stdlib-js/stdlib/commit/0fb0fe97d297d07b23c37f8cebbb2120b529fa02) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/mean` [(#17072)](https://github.com/stdlib-js/stdlib/pull/17072) _(by Razeen Shaheed)_
+-   [`099bb29`](https://github.com/stdlib-js/stdlib/commit/099bb29c8a8a0ff5f115cebf4d592fb4b555a626) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/kurtosis` [(#17071)](https://github.com/stdlib-js/stdlib/pull/17071) _(by Razeen Shaheed)_
+-   [`23893aa`](https://github.com/stdlib-js/stdlib/commit/23893aa10ae9376cd48d3702a87c546b67113f91) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/entropy` [(#17069)](https://github.com/stdlib-js/stdlib/pull/17069) _(by Razeen Shaheed)_
+-   [`08ac0aa`](https://github.com/stdlib-js/stdlib/commit/08ac0aa85c564964d734d9e62badf42308d9fe5f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/variance` [(#17068)](https://github.com/stdlib-js/stdlib/pull/17068) _(by Razeen Shaheed)_
+-   [`2fad3a7`](https://github.com/stdlib-js/stdlib/commit/2fad3a7122410057e4509b75713befec88382834) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/stdev` [(#17067)](https://github.com/stdlib-js/stdlib/pull/17067) _(by Razeen Shaheed)_
+-   [`08362a2`](https://github.com/stdlib-js/stdlib/commit/08362a29ddcb63159943f6bae6dff6fa046ea04f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/skewness` [(#17066)](https://github.com/stdlib-js/stdlib/pull/17066) _(by Razeen Shaheed)_
+-   [`80ad7f4`](https://github.com/stdlib-js/stdlib/commit/80ad7f42348063b00382ebe0557d2c95584116bf) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/pmf` [(#17065)](https://github.com/stdlib-js/stdlib/pull/17065) _(by Razeen Shaheed)_
+-   [`4f70a0f`](https://github.com/stdlib-js/stdlib/commit/4f70a0ff835321a572b652c3d4633cb8944e7fd7) - **feat:** add `stats/base/dists/wald` namespace [(#15861)](https://github.com/stdlib-js/stdlib/pull/15861) _(by Manit Roy, Karan Anand, Philipp Burckhardt)_
+-   [`8fb16e7`](https://github.com/stdlib-js/stdlib/commit/8fb16e7267f1b81c98367d08c83c613bf85e7a8f) - **feat:** add `stats/base/dists/wald/ctor` [(#15859)](https://github.com/stdlib-js/stdlib/pull/15859) _(by Manit Roy, Karan Anand)_
+-   [`6e85ea9`](https://github.com/stdlib-js/stdlib/commit/6e85ea9c05a23999cdb30fd70532f04a633edf26) - **docs:** fix README equations in `stats/base/dists/negative-binomial` [(#16226)](https://github.com/stdlib-js/stdlib/pull/16226) _(by Prashant Kumar Yadav, Philipp Burckhardt, Claude Opus 5.5)_
+-   [`210954f`](https://github.com/stdlib-js/stdlib/commit/210954f18e29de4259938cdc5c81caeb74e6992d) - **docs:** fix README equation in `stats/base/dists/logistic/entropy` [(#16230)](https://github.com/stdlib-js/stdlib/pull/16230) _(by Prashant Kumar Yadav)_
+-   [`a17b5d6`](https://github.com/stdlib-js/stdlib/commit/a17b5d605ddc460c0fadd4ec84bf559c2e6b1080) - **docs:** fix README equation in `stats/base/dists/halfnormal/entropy` [(#16229)](https://github.com/stdlib-js/stdlib/pull/16229) _(by Prashant Kumar Yadav)_
+-   [`39cce47`](https://github.com/stdlib-js/stdlib/commit/39cce4766341c55fe4d1f8b36ef8a2c5504b2197) - **docs:** fix README equation in `stats/base/dists/rayleigh/kurtosis` [(#16228)](https://github.com/stdlib-js/stdlib/pull/16228) _(by Prashant Kumar Yadav)_
+-   [`8cadd91`](https://github.com/stdlib-js/stdlib/commit/8cadd9120e0e86cf864717a3be16a999e743ec88) - **docs:** fix README equation in `stats/base/dists/t/kurtosis` [(#16227)](https://github.com/stdlib-js/stdlib/pull/16227) _(by Prashant Kumar Yadav)_
+-   [`73b9ce4`](https://github.com/stdlib-js/stdlib/commit/73b9ce42fd124d608cf49d7df4c79e18c7f2705a) - **docs:** fix README equations in `stats/base/dists/arcsine` [(#16225)](https://github.com/stdlib-js/stdlib/pull/16225) _(by Prashant Kumar Yadav)_
+-   [`908c170`](https://github.com/stdlib-js/stdlib/commit/908c17040acb7d67c13b2d3d15e3786bb2b86bec) - **docs:** fix README equations in `stats/base/dists/f` [(#16223)](https://github.com/stdlib-js/stdlib/pull/16223) _(by Prashant Kumar Yadav)_
+-   [`4d61076`](https://github.com/stdlib-js/stdlib/commit/4d610768a05bf0ea858e38e65356e6c713f2a7ab) - **docs:** fix README equations in `stats/base/dists/beta` and `betaprime` [(#16222)](https://github.com/stdlib-js/stdlib/pull/16222) _(by Prashant Kumar Yadav)_
+-   [`da86958`](https://github.com/stdlib-js/stdlib/commit/da86958e313ae3353955461406a71a86598ee0dd) - **docs:** add missing intro section [(#17015)](https://github.com/stdlib-js/stdlib/pull/17015) _(by Kartik)_
+-   [`f248c1b`](https://github.com/stdlib-js/stdlib/commit/f248c1b0d931b4bae586f47d1d84151efc14ded9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/poisson/variance` [(#17035)](https://github.com/stdlib-js/stdlib/pull/17035) _(by Chirag Anand)_
+-   [`e168d49`](https://github.com/stdlib-js/stdlib/commit/e168d49d0a51dadb870c444491eca62a37fa4c67) - **refactor:** use `constants/float64/nan` in `stats/base/dists/anglit/variance` [(#17038)](https://github.com/stdlib-js/stdlib/pull/17038) _(by UJJWAL RAJ)_
+-   [`688dcb7`](https://github.com/stdlib-js/stdlib/commit/688dcb7ea3df980f1960f29911526de91cd5ee2d) - **refactor:** use `constants/float64/nan` in `stats/base/dists/beta/median` [(#17037)](https://github.com/stdlib-js/stdlib/pull/17037) _(by Chirag Anand)_
+-   [`1a00f83`](https://github.com/stdlib-js/stdlib/commit/1a00f833bacfe01af204154af351130e79f89192) - **refactor:** use `constants/float64/nan` in `stats/base/dists/anglit/entropy` [(#17039)](https://github.com/stdlib-js/stdlib/pull/17039) _(by UJJWAL RAJ)_
+-   [`92ba0c7`](https://github.com/stdlib-js/stdlib/commit/92ba0c7916b8c574a89ba409dec524df7b5110fb) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/cdf` [(#16983)](https://github.com/stdlib-js/stdlib/pull/16983) _(by Razeen Shaheed)_
+-   [`634e88c`](https://github.com/stdlib-js/stdlib/commit/634e88cee3713c70ee002e9b9f261182149a727d) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/entropy` [(#16984)](https://github.com/stdlib-js/stdlib/pull/16984) _(by Razeen Shaheed)_
+-   [`e9f5478`](https://github.com/stdlib-js/stdlib/commit/e9f5478602c7cfd211b79276e15ec5bdeecb4b57) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/kurtosis` [(#16985)](https://github.com/stdlib-js/stdlib/pull/16985) _(by Razeen Shaheed)_
+-   [`38b5372`](https://github.com/stdlib-js/stdlib/commit/38b5372b39518dc17cbe5e5ddc65441f1433123f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/logcdf` [(#16986)](https://github.com/stdlib-js/stdlib/pull/16986) _(by Razeen Shaheed)_
+-   [`8e8a7c1`](https://github.com/stdlib-js/stdlib/commit/8e8a7c1ae851f3c3cb9039eee90a4181958d8255) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/mean` [(#16988)](https://github.com/stdlib-js/stdlib/pull/16988) _(by Razeen Shaheed)_
+-   [`3a5ab37`](https://github.com/stdlib-js/stdlib/commit/3a5ab37a2e21ef8defd1d88f98deab3f97c885f9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/median` [(#16989)](https://github.com/stdlib-js/stdlib/pull/16989) _(by Razeen Shaheed)_
+-   [`d8c0c70`](https://github.com/stdlib-js/stdlib/commit/d8c0c700ce2c19feb30e01b4abb97cac4afef581) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/mgf` [(#16990)](https://github.com/stdlib-js/stdlib/pull/16990) _(by Razeen Shaheed)_
+-   [`f93062a`](https://github.com/stdlib-js/stdlib/commit/f93062af43df03d172adec7f31c507038cfbe96f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/logpmf` [(#16987)](https://github.com/stdlib-js/stdlib/pull/16987) _(by Razeen Shaheed)_
+-   [`70d5a6e`](https://github.com/stdlib-js/stdlib/commit/70d5a6e8cc4c89bd2a0f85b6556c501059457afc) - **docs:** fix return annotations [(#16992)](https://github.com/stdlib-js/stdlib/pull/16992) _(by Philipp Burckhardt)_
+-   [`757c4d1`](https://github.com/stdlib-js/stdlib/commit/757c4d1c37442bd048bff1ce2aabe3fdd7ff11e7) - **chore:** fix JavaScript lint errors [(#16672)](https://github.com/stdlib-js/stdlib/pull/16672) _(by Kartik)_
+-   [`723feb5`](https://github.com/stdlib-js/stdlib/commit/723feb5a718b6014336fd5ab4ea2f3f2b5f66a08) - **refactor:** use `constants/float64/nan` in `stats/base/dists/arcsine/quantile` [(#16974)](https://github.com/stdlib-js/stdlib/pull/16974) _(by Debojit Dey)_
+-   [`07c385e`](https://github.com/stdlib-js/stdlib/commit/07c385eae1590d882248563e1a831a254059d4f4) - **refactor:** use `constants/float64/nan` in `stats/base/dists/beta/mode` [(#16975)](https://github.com/stdlib-js/stdlib/pull/16975) _(by Debojit Dey)_
+-   [`cd234e7`](https://github.com/stdlib-js/stdlib/commit/cd234e7b998e3cfb833bcadb20a55eb8f953d516) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/cdf` [(#16921)](https://github.com/stdlib-js/stdlib/pull/16921) _(by Razeen Shaheed)_
+-   [`fec0e24`](https://github.com/stdlib-js/stdlib/commit/fec0e24dc09db64c6b85bdc6eba9dfc85a488785) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/logcdf` [(#16923)](https://github.com/stdlib-js/stdlib/pull/16923) _(by Razeen Shaheed)_
+-   [`0cfb864`](https://github.com/stdlib-js/stdlib/commit/0cfb864dd820e4cc3405d6ea81856148bd581f82) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/entropy` [(#16922)](https://github.com/stdlib-js/stdlib/pull/16922) _(by Razeen Shaheed)_
+-   [`263c046`](https://github.com/stdlib-js/stdlib/commit/263c046a786aee9c5dcaa6d8c1f4c9f5469ceb7a) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/logpdf` [(#16924)](https://github.com/stdlib-js/stdlib/pull/16924) _(by Razeen Shaheed)_
+-   [`25c15a0`](https://github.com/stdlib-js/stdlib/commit/25c15a0293e0864c3689801d5c482a4d5e4055ad) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/logpmf` [(#16925)](https://github.com/stdlib-js/stdlib/pull/16925) _(by Razeen Shaheed)_
+-   [`516495a`](https://github.com/stdlib-js/stdlib/commit/516495a62865431ea163a73ae399b369bed8ba98) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/mgf` [(#16926)](https://github.com/stdlib-js/stdlib/pull/16926) _(by Razeen Shaheed)_
+-   [`d309697`](https://github.com/stdlib-js/stdlib/commit/d30969731b15d1d6f56daacf495615cb7579188b) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/pdf` [(#16927)](https://github.com/stdlib-js/stdlib/pull/16927) _(by Razeen Shaheed)_
+-   [`eb5086f`](https://github.com/stdlib-js/stdlib/commit/eb5086f85e283ca1a07425b963da6f311e5f9986) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/pmf` [(#16928)](https://github.com/stdlib-js/stdlib/pull/16928) _(by Razeen Shaheed)_
+-   [`e854f14`](https://github.com/stdlib-js/stdlib/commit/e854f142d0440864cdf79276cda5a3cc2d0054a6) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/quantile` [(#16929)](https://github.com/stdlib-js/stdlib/pull/16929) _(by Razeen Shaheed)_
+-   [`9a3cb28`](https://github.com/stdlib-js/stdlib/commit/9a3cb28cf0a5a87c1b0e6de36eaa1efc7e5517f9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/stdev` [(#16930)](https://github.com/stdlib-js/stdlib/pull/16930) _(by Razeen Shaheed)_
+-   [`3520703`](https://github.com/stdlib-js/stdlib/commit/35207032b5496666ced1dd1f7d3a9510060e4336) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/variance` [(#16931)](https://github.com/stdlib-js/stdlib/pull/16931) _(by Razeen Shaheed)_
+-   [`238ed7c`](https://github.com/stdlib-js/stdlib/commit/238ed7c9d67672b94fd19a3368b6ee56e711fe09) - **refactor:** use `constants/float64/nan` in `stats/base/dists/arcsine/logpdf` [(#16933)](https://github.com/stdlib-js/stdlib/pull/16933) _(by Debojit Dey)_
+-   [`7e97299`](https://github.com/stdlib-js/stdlib/commit/7e97299bd5c30fe9896bb7986039939509b32219) - **refactor:** use `constants/float64/nan` in `stats/base/dists/arcsine/logcdf` [(#16946)](https://github.com/stdlib-js/stdlib/pull/16946) _(by Debojit Dey)_
+-   [`28266dd`](https://github.com/stdlib-js/stdlib/commit/28266dd385dd67876970c97b282ab2810f87e89b) - **fix:** return `NaN` for invalid `k` in `stats/base/dists/chi/cdf` factory [(#16894)](https://github.com/stdlib-js/stdlib/pull/16894) _(by Anshu Raj Bisoyi)_
+-   [`f7d6bda`](https://github.com/stdlib-js/stdlib/commit/f7d6bdae54eb080c75558d6f23f9e14edac8dc28) - **refactor:** use `constants/float64/nan` in `stats/base/dists/anglit/stdev` [(#16899)](https://github.com/stdlib-js/stdlib/pull/16899) _(by Debojit Dey)_
+-   [`cfb52ac`](https://github.com/stdlib-js/stdlib/commit/cfb52ac471feab8c015831e8e561b09227606163) - **refactor:** use `constants/float64/nan` in `stats/base/dists/arcsine/pdf` [(#16901)](https://github.com/stdlib-js/stdlib/pull/16901) _(by Debojit Dey)_
+-   [`91b625b`](https://github.com/stdlib-js/stdlib/commit/91b625b62ee0a0331e9599434e06a8bda5d69ca7) - **refactor:** use `constants/float64/nan` in `stats/base/dists/arcsine/cdf` [(#16903)](https://github.com/stdlib-js/stdlib/pull/16903) _(by Debojit Dey)_
+-   [`57d0f4c`](https://github.com/stdlib-js/stdlib/commit/57d0f4c178c6641d073993314cc0ba76064ebd95) - **refactor:** use `constants/float64/nan` in `stats/base/dists/arcsine/variance` [(#16907)](https://github.com/stdlib-js/stdlib/pull/16907) _(by Chirag Anand)_
+-   [`aa353db`](https://github.com/stdlib-js/stdlib/commit/aa353db7e988b83fdfb5ba43b847a81253ba720f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/mode` [(#16887)](https://github.com/stdlib-js/stdlib/pull/16887) _(by Razeen Shaheed)_
+-   [`3ab6683`](https://github.com/stdlib-js/stdlib/commit/3ab6683d2c7c8d609f3ec85750c6a57968266898) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/median` [(#16886)](https://github.com/stdlib-js/stdlib/pull/16886) _(by Razeen Shaheed)_
+-   [`0759263`](https://github.com/stdlib-js/stdlib/commit/075926328a39e91e3d7d57e8dca11d8def84ca34) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/variance` [(#16885)](https://github.com/stdlib-js/stdlib/pull/16885) _(by Razeen Shaheed)_
+-   [`84329df`](https://github.com/stdlib-js/stdlib/commit/84329dfe4dfc4d330d09272d3243a2a206c9e390) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/stdev` [(#16884)](https://github.com/stdlib-js/stdlib/pull/16884) _(by Razeen Shaheed)_
+-   [`e5ae1b9`](https://github.com/stdlib-js/stdlib/commit/e5ae1b947630632e8e88aff4e1dcc8dce214b325) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/kurtosis` [(#16881)](https://github.com/stdlib-js/stdlib/pull/16881) _(by Razeen Shaheed)_
+-   [`43c84ee`](https://github.com/stdlib-js/stdlib/commit/43c84ee76ddd85a7f290daac4ee37b9c20bf7a01) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/mode` [(#16882)](https://github.com/stdlib-js/stdlib/pull/16882) _(by Razeen Shaheed)_
+-   [`115ae2d`](https://github.com/stdlib-js/stdlib/commit/115ae2d790e650c85f8b882cfa753e554064be48) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/entropy` [(#16880)](https://github.com/stdlib-js/stdlib/pull/16880) _(by Razeen Shaheed)_
+-   [`4018f2d`](https://github.com/stdlib-js/stdlib/commit/4018f2dbc247c41e6ef52ea29de74b18f2a387a6) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/skewness` [(#16883)](https://github.com/stdlib-js/stdlib/pull/16883) _(by Razeen Shaheed)_
+-   [`16a22d8`](https://github.com/stdlib-js/stdlib/commit/16a22d80d97c120c8ee44e7e2801133e47d6f14f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/anglit/median` [(#16879)](https://github.com/stdlib-js/stdlib/pull/16879) _(by Debojit Dey)_
+-   [`b4a2e1b`](https://github.com/stdlib-js/stdlib/commit/b4a2e1ba01b07bccde6cfea06f26200208a44806) - **refactor:** use `constants/float64/nan` in `stats/base/dists/chisquare/mode` [(#16822)](https://github.com/stdlib-js/stdlib/pull/16822) _(by Razeen Shaheed)_
+-   [`841d75b`](https://github.com/stdlib-js/stdlib/commit/841d75be70eab074708c406ce8702e5b50252c26) - **refactor:** use `constants/float64/nan` in `stats/base/dists/chisquare/skewness` [(#16823)](https://github.com/stdlib-js/stdlib/pull/16823) _(by Razeen Shaheed)_
+-   [`d102359`](https://github.com/stdlib-js/stdlib/commit/d1023598c9e3b9a8d65cf21e152790764de1c30e) - **refactor:** use `constants/float64/nan` in `stats/base/dists/chisquare/variance` [(#16824)](https://github.com/stdlib-js/stdlib/pull/16824) _(by Razeen Shaheed)_
+-   [`b0b3602`](https://github.com/stdlib-js/stdlib/commit/b0b3602f5aac504e2b11442371f968db3c723f52) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/quantile` [(#16827)](https://github.com/stdlib-js/stdlib/pull/16827) _(by Razeen Shaheed)_
+-   [`68415c2`](https://github.com/stdlib-js/stdlib/commit/68415c2abdef58afef48878cd7279a00346855f0) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/mean` [(#16828)](https://github.com/stdlib-js/stdlib/pull/16828) _(by Razeen Shaheed)_
+-   [`d8cb4b1`](https://github.com/stdlib-js/stdlib/commit/d8cb4b19ee3d31302acb0c26c52695928b5e37c7) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/logcdf` [(#16826)](https://github.com/stdlib-js/stdlib/pull/16826) _(by Razeen Shaheed)_
+-   [`e496763`](https://github.com/stdlib-js/stdlib/commit/e4967630b9c7761cc7a8fc42b5769fd187c14604) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/median` [(#16829)](https://github.com/stdlib-js/stdlib/pull/16829) _(by Razeen Shaheed)_
+-   [`c1c04fe`](https://github.com/stdlib-js/stdlib/commit/c1c04fedb76c60a42128c1a27d3ffd1fe7901d53) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/cdf` [(#16825)](https://github.com/stdlib-js/stdlib/pull/16825) _(by Razeen Shaheed)_
+-   [`52a65e4`](https://github.com/stdlib-js/stdlib/commit/52a65e4dfc26c8cb1b3cf4e920d5e5665f07a784) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/mean` [(#16853)](https://github.com/stdlib-js/stdlib/pull/16853) _(by Kartik)_
+-   [`acd55bb`](https://github.com/stdlib-js/stdlib/commit/acd55bbf0560b9df8f27e6a467dbc5409c35d627) - **refactor:** use `constants/float64/nan` in `stats/base/dists/anglit/mean` [(#16839)](https://github.com/stdlib-js/stdlib/pull/16839) _(by Debojit Dey)_
+-   [`c6715e3`](https://github.com/stdlib-js/stdlib/commit/c6715e38ab34447ece180876f5dec9ab09917d74) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/mean` [(#16854)](https://github.com/stdlib-js/stdlib/pull/16854) _(by Kartik)_
+-   [`bacda0a`](https://github.com/stdlib-js/stdlib/commit/bacda0ae9ed5d1458d5f178be770f5148f0171a5) - **refactor:** use `constants/float64/nan` in `stats/base/dists/t/mean` [(#16855)](https://github.com/stdlib-js/stdlib/pull/16855) _(by Kartik)_
+-   [`ea230ca`](https://github.com/stdlib-js/stdlib/commit/ea230caedde5721c6bde89a9ef15318eba8a495c) - **refactor:** use `constants/float64/nan` in `stats/base/dists/arcsine/mean` [(#16840)](https://github.com/stdlib-js/stdlib/pull/16840) _(by sainisaransh15-alt)_
+-   [`9dc9c23`](https://github.com/stdlib-js/stdlib/commit/9dc9c23db87dc01a155276015baa57e981c6c2bb) - **refactor:** use `constants/float64/nan` in `stats/base/dists/logistic/mean` [(#16846)](https://github.com/stdlib-js/stdlib/pull/16846) _(by Uday Gund)_
+-   [`0e47c97`](https://github.com/stdlib-js/stdlib/commit/0e47c973d9e3e2e4e35fea32638d177cfa8cd4c1) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/logcdf` [(#16844)](https://github.com/stdlib-js/stdlib/pull/16844) _(by Uday Gund)_
+-   [`09cb5fe`](https://github.com/stdlib-js/stdlib/commit/09cb5fec2e06c1720ce731b33507117986632646) - **refactor:** use `constants/float64/nan` in `stats/base/dists/triangular/mean` [(#16852)](https://github.com/stdlib-js/stdlib/pull/16852) _(by Kartik)_
+-   [`fed67ca`](https://github.com/stdlib-js/stdlib/commit/fed67ca5c061226163931386318cc61a44dbfc69) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/cdf` [(#16811)](https://github.com/stdlib-js/stdlib/pull/16811) _(by Razeen Shaheed)_
+-   [`858b019`](https://github.com/stdlib-js/stdlib/commit/858b019c7df1c9f1d247116c3192a1235de65e80) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/logpdf` [(#16812)](https://github.com/stdlib-js/stdlib/pull/16812) _(by Razeen Shaheed)_
+-   [`8fc070b`](https://github.com/stdlib-js/stdlib/commit/8fc070ba688cdb08c7175432a282a1a96e35b0e4) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/pdf` [(#16813)](https://github.com/stdlib-js/stdlib/pull/16813) _(by Razeen Shaheed)_
+-   [`4909b8b`](https://github.com/stdlib-js/stdlib/commit/4909b8b29c1900038c9fc55b82a8975c799226a5) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/quantile` [(#16814)](https://github.com/stdlib-js/stdlib/pull/16814) _(by Razeen Shaheed)_
+-   [`63666fe`](https://github.com/stdlib-js/stdlib/commit/63666fe1f0d9fd47b0abf79becfcc7f4e3ff6750) - **refactor:** use `constants/float64/nan` in `stats/base/dists/chisquare/entropy` [(#16815)](https://github.com/stdlib-js/stdlib/pull/16815) _(by Razeen Shaheed)_
+-   [`6c6990c`](https://github.com/stdlib-js/stdlib/commit/6c6990ccfd9b16a0b87a38302716c28b6720347a) - **refactor:** use `constants/float64/nan` in `stats/base/dists/chisquare/kurtosis` [(#16816)](https://github.com/stdlib-js/stdlib/pull/16816) _(by Razeen Shaheed)_
+-   [`c7c0822`](https://github.com/stdlib-js/stdlib/commit/c7c08221c1448535b139b49ba46ce11bd83f9565) - **refactor:** use `constants/float64/nan` in `stats/base/dists/chisquare/mean` [(#16817)](https://github.com/stdlib-js/stdlib/pull/16817) _(by Razeen Shaheed)_
+-   [`22dd39d`](https://github.com/stdlib-js/stdlib/commit/22dd39d3ad9862950aedee10baccceda90d2bbfa) - **refactor:** use `constants/float64/nan` in `stats/base/dists/chisquare/mgf` [(#16818)](https://github.com/stdlib-js/stdlib/pull/16818) _(by Razeen Shaheed)_
+-   [`4c48983`](https://github.com/stdlib-js/stdlib/commit/4c48983e62421e73560fe83e1b8b3dd662d4e8c9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/kurtosis` [(#16707)](https://github.com/stdlib-js/stdlib/pull/16707) _(by Razeen Shaheed)_
+-   [`30a14d7`](https://github.com/stdlib-js/stdlib/commit/30a14d799ff341aedb97c984858b73570b0550c9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/skewness` [(#16708)](https://github.com/stdlib-js/stdlib/pull/16708) _(by Razeen Shaheed)_
+-   [`45a5bb9`](https://github.com/stdlib-js/stdlib/commit/45a5bb98b739540731d0b33123aa8bfc5e7dcd8f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/stdev` [(#16710)](https://github.com/stdlib-js/stdlib/pull/16710) _(by Razeen Shaheed)_
+-   [`de90953`](https://github.com/stdlib-js/stdlib/commit/de90953ea2b9296fd31f5d10a8605380746b091f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/variance` [(#16709)](https://github.com/stdlib-js/stdlib/pull/16709) _(by Razeen Shaheed)_
+-   [`9d20493`](https://github.com/stdlib-js/stdlib/commit/9d204931e0793fde06feb579d6efb0b9784744f4) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/entropy` [(#16711)](https://github.com/stdlib-js/stdlib/pull/16711) _(by Razeen Shaheed)_
+-   [`6c9f3d7`](https://github.com/stdlib-js/stdlib/commit/6c9f3d7d4ce8ef245a6ea9f9eba7dbe0749aab1b) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/mgf` [(#16712)](https://github.com/stdlib-js/stdlib/pull/16712) _(by Razeen Shaheed)_
+-   [`05c91fb`](https://github.com/stdlib-js/stdlib/commit/05c91fb92d5b7f36185a64096ad31b3fc12e95cc) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/median` [(#16706)](https://github.com/stdlib-js/stdlib/pull/16706) _(by Razeen Shaheed)_
+-   [`fbca43f`](https://github.com/stdlib-js/stdlib/commit/fbca43ff41374bd7f993e36d54cf9ec496f1cdb5) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/mode` [(#16705)](https://github.com/stdlib-js/stdlib/pull/16705) _(by Razeen Shaheed)_
+-   [`f008bf3`](https://github.com/stdlib-js/stdlib/commit/f008bf3988c36006ff71feacc7cfe4af94c149ae) - **bench:** refactor random number generation in `stats/base/dists/triangular` [(#16644)](https://github.com/stdlib-js/stdlib/pull/16644) _(by Parth Dembla, Athan Reines)_
+-   [`7e0af58`](https://github.com/stdlib-js/stdlib/commit/7e0af585e61692ec8e8f6da8d3da3edd2cf7e92c) - **docs:** clean-up [(#16642)](https://github.com/stdlib-js/stdlib/pull/16642) _(by Philipp Burckhardt)_
+-   [`c429225`](https://github.com/stdlib-js/stdlib/commit/c429225cd3b8b6a772992a24659d47702566f688) - **refactor:** use `constants/float64/nan` in `stats/base/dists/rayleigh/mode` [(#16623)](https://github.com/stdlib-js/stdlib/pull/16623) _(by Karan Gupta)_
+-   [`44c4f25`](https://github.com/stdlib-js/stdlib/commit/44c4f255aef7e272827a76535fe97a80b466c878) - **chore:** fix EditorConfig lint errors [(#16587)](https://github.com/stdlib-js/stdlib/pull/16587) _(by Hayabusa)_
+-   [`04f716f`](https://github.com/stdlib-js/stdlib/commit/04f716f5b8069689d2a64c94040e1ac37167cf3f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/rayleigh/median` [(#16619)](https://github.com/stdlib-js/stdlib/pull/16619) _(by Karan Gupta)_
+-   [`1be9af7`](https://github.com/stdlib-js/stdlib/commit/1be9af769b3d08af1bc33cb10708382b7e338155) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/mean` [(#16601)](https://github.com/stdlib-js/stdlib/pull/16601) _(by Sharman1661)_
+-   [`702d988`](https://github.com/stdlib-js/stdlib/commit/702d988946aa641f6e2ab9c00ce979901e119eab) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/mode` [(#16606)](https://github.com/stdlib-js/stdlib/pull/16606) _(by Sharman1661)_
+-   [`78b35ec`](https://github.com/stdlib-js/stdlib/commit/78b35ec7001041bac96f249a7f713c7deec18b3b) - **refactor:** use `constants/float64/nan` in `stats/base/dists/rayleigh/mean` [(#16607)](https://github.com/stdlib-js/stdlib/pull/16607) _(by Karan Gupta)_
+-   [`635af9a`](https://github.com/stdlib-js/stdlib/commit/635af9a74bb9aa9e7f8ed4b6036b79053d118c72) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gumbel/mean` [(#16610)](https://github.com/stdlib-js/stdlib/pull/16610) _(by Razeen Shaheed)_
+-   [`5d547bb`](https://github.com/stdlib-js/stdlib/commit/5d547bbc471728852704eb305f04054996afd105) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/logpdf` [(#16579)](https://github.com/stdlib-js/stdlib/pull/16579) _(by Subham Mahapatra)_
+-   [`79e480d`](https://github.com/stdlib-js/stdlib/commit/79e480d5b5631cbeef10e0c25bd91b3c7327b918) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/cdf` [(#16578)](https://github.com/stdlib-js/stdlib/pull/16578) _(by Subham Mahapatra)_
+-   [`682c7e5`](https://github.com/stdlib-js/stdlib/commit/682c7e528c644bfc91448f452ad0e73f70173308) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/pdf` [(#16581)](https://github.com/stdlib-js/stdlib/pull/16581) _(by Subham Mahapatra)_
+-   [`3cac5ee`](https://github.com/stdlib-js/stdlib/commit/3cac5eea45980dce837240aee04b57a5e1abcc48) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/mgf` [(#16580)](https://github.com/stdlib-js/stdlib/pull/16580) _(by Subham Mahapatra)_
+-   [`28286c3`](https://github.com/stdlib-js/stdlib/commit/28286c39ab607a8e823383cb732d4c72fd55e398) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/kurtosis` [(#16566)](https://github.com/stdlib-js/stdlib/pull/16566) _(by Subham Mahapatra)_
+-   [`7ea6bb1`](https://github.com/stdlib-js/stdlib/commit/7ea6bb1e255c96b10a8dda1e751337307c049896) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/skewness` [(#16567)](https://github.com/stdlib-js/stdlib/pull/16567) _(by Subham Mahapatra)_
+-   [`648ec0f`](https://github.com/stdlib-js/stdlib/commit/648ec0ffd38c2dd003f58355f328f9a189cf6646) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/stdev` [(#16558)](https://github.com/stdlib-js/stdlib/pull/16558) _(by Subham Mahapatra)_
+-   [`cac09de`](https://github.com/stdlib-js/stdlib/commit/cac09de38bff03d6f7249b1effda889bbcb172a8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/variance` [(#16559)](https://github.com/stdlib-js/stdlib/pull/16559) _(by Subham Mahapatra)_
+-   [`0ed7f0b`](https://github.com/stdlib-js/stdlib/commit/0ed7f0b340be8f892ea8b50cfc1fa4ede1349eab) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/entropy` [(#16560)](https://github.com/stdlib-js/stdlib/pull/16560) _(by Subham Mahapatra)_
+-   [`4ff1612`](https://github.com/stdlib-js/stdlib/commit/4ff16126926ce482b471012528ec526d39cdd1d2) - **build:** upgrade Boost & compile C++ test fixture runners w C++14 [(#16545)](https://github.com/stdlib-js/stdlib/pull/16545) _(by Mara Averick)_
+-   [`dd9b3f6`](https://github.com/stdlib-js/stdlib/commit/dd9b3f64b40ad91eea64a291f4f9e35b0b7e581b) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/mode` [(#16537)](https://github.com/stdlib-js/stdlib/pull/16537) _(by Subham Mahapatra)_
+-   [`9d1cf8d`](https://github.com/stdlib-js/stdlib/commit/9d1cf8d95d333b65408892a225ead7682c37f8af) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/median` [(#16536)](https://github.com/stdlib-js/stdlib/pull/16536) _(by Subham Mahapatra)_
+-   [`cebfeb1`](https://github.com/stdlib-js/stdlib/commit/cebfeb198fc6f0899f56769f2a94aad3b4d04115) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/mean` [(#16535)](https://github.com/stdlib-js/stdlib/pull/16535) _(by Subham Mahapatra)_
 -   [`09f03dd`](https://github.com/stdlib-js/stdlib/commit/09f03dd17ff939ee738b0cf1f08bdd7b07a3ea0b) - **docs:** fix typo [(#16524)](https://github.com/stdlib-js/stdlib/pull/16524) _(by ItsAbir005)_
 -   [`8f624de`](https://github.com/stdlib-js/stdlib/commit/8f624de7eaf721da6bdb42adc299c4876a856c0f) - **style:** add missing whitespace [(#16522)](https://github.com/stdlib-js/stdlib/pull/16522) _(by Philipp Burckhardt)_
 -   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
@@ -933,39 +1155,56 @@ A total of 39 issues were closed in this release:
 
 ### Contributors
 
-A total of 39 people contributed to this release. Thank you to the following contributors:
+A total of 58 people contributed to this release. Thank you to the following contributors:
 
+-   Aditya Pandey
+-   Anshu Raj Bisoyi
 -   Aryan Sharma
 -   Aryan kumar
 -   Athan Reines
 -   Bhargav Dabhade
 -   Blessed Oigbochie
+-   Chirag Anand
+-   Claude Opus 5.5
+-   Debojit Dey
 -   Dev Goel
 -   Devansh Patel
 -   Divyanshu
 -   Guneet Gill
 -   Hardik Gupta
+-   Hayabusa
+-   Ippili Chinmayi
 -   ItsAbir005
 -   Jannatul Mawa
 -   Kamal Singh Rautela
 -   Karan Anand
+-   Karan Gupta
+-   Kartik
 -   LZYCODEr
 -   Lokesh Ranjan
 -   Manit Roy
 -   Mara Averick
 -   Mohamed Mohey
 -   Neeraj Pathak
+-   NginxL
 -   Nirmal Jyoti Biswas
 -   Om Anand
 -   Om-A-osc
 -   Paradox
+-   Parth Dembla
 -   Partha Das
 -   Philipp Burckhardt
 -   Prashant Kumar Yadav
 -   RONAK CHAKRAWATI
+-   Razeen Shaheed
+-   Sharman1661
 -   Shubham
 -   Siddhartha Mondal
+-   Subham Mahapatra
+-   UJJWAL RAJ
+-   Uday Gund
 -   Ujjwal Verma
+-   Utkarsh Patwa
 -   Vipeen Kumar
 -   Vishal Gaikwad
 -   Vishal..
@@ -974,6 +1213,8 @@ A total of 39 people contributed to this release. Thank you to the following con
 -   Yuvi Mittal
 -   anee3
 -   harsh-thakkar7
+-   naman goyal
+-   sainisaransh15-alt
 
 </section>
 
